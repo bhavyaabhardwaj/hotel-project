@@ -1,0 +1,55 @@
+body{
+font-family:Arial;
+background:#f2f2f2;
+margin:20px;
+}
+
+h1{
+text-align:center;
+}
+
+.container{
+width:80%;
+margin:auto;
+}
+
+.card{
+display:flex;
+border:1px solid gray;
+background:white;
+padding:10px;
+margin:15px 0;
+}
+
+.card img{
+width:220px;
+height:150px;
+margin-right:20px;
+}
+
+.info{
+margin-top:10px;
+}
+
+button{
+padding:8px 15px;
+background:blue;
+color:white;
+border:none;
+cursor:pointer;
+margin-top:10px;
+}
+
+.detail{
+width:600px;
+margin:auto;
+border:1px solid gray;
+background:white;
+padding:20px;
+text-align:center;
+}
+
+.detail img{
+width:450px;
+height:280px;
+}
